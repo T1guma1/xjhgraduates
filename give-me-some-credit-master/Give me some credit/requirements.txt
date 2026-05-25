@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+joblib
+fastapi
+uvicorn
+mysql-connector-python
+xgboost
+requests
+beautifulsoup4
+openai
